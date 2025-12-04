@@ -57,9 +57,9 @@ nav a {
     font-size: 25px;
 }
 
-.home {
-    border-bottom: solid #4C2800;
-}
+
+
+
 
 /* CLASSES */
 .title {
@@ -142,4 +142,8 @@ nav a {
 
 .imagens img {
     width: 28%;
+}
+
+.marcado {
+    border-bottom: solid #4C2800 10px;
 }
